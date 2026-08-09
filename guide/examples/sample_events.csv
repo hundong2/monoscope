@@ -1,0 +1,11 @@
+timestamp,service,status,duration_ms
+2026-08-09T10:00:00Z,checkout-api,200,120
+2026-08-09T10:00:01Z,checkout-api,200,145
+2026-08-09T10:00:02Z,checkout-api,200,180
+2026-08-09T10:00:03Z,checkout-api,200,210
+2026-08-09T10:00:04Z,checkout-api,500,420
+2026-08-09T10:00:00Z,payment-api,200,80
+2026-08-09T10:00:01Z,payment-api,200,95
+2026-08-09T10:00:02Z,payment-api,503,600
+2026-08-09T10:00:03Z,payment-api,502,720
+2026-08-09T10:00:04Z,payment-api,200,110

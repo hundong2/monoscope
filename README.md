@@ -15,6 +15,8 @@ Ingest and explore logs, traces, and metrics stored in your S3 buckets. Query wi
 
 </div>
 
+**Languages:** [English](README.md) | [한국어](README_kor.md) · [한국어 학습 가이드](guide/README.md)
+
 <div align="center" style="margin-top: 1em; margin-bottom: 1em;">
 <a href="#what-is-monoscope">What is Monoscope?</a> • <a href="#cloud-vs-self-hosted">Cloud vs Self-hosted</a> • <a href="#quick-start">Quick Start</a> • <a href="#ai-agents--reports">AI Agents</a> • <a href="#roadmap">Roadmap</a>
 </div>
@@ -363,6 +365,8 @@ Real-time metrics and performance monitoring with AI-powered insights.
 
 ## Documentation
 
+- [한국어 README](README_kor.md)
+- [한국어 학습 가이드](guide/README.md)
 - [Getting Started Guide](docs/getting-started.md)
 - [CLI Reference](docs/cli.md)
 - [MCP Server](docs/mcp.md)
